@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is passed to the language model in a RAG pipeline?",
+    "expected_doc_id": "rag_intro"
+  },
+  {
+    "question": "What metadata should a chunk record keep?",
+    "expected_doc_id": "chroma_notes"
+  }
+]

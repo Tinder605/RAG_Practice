@@ -1,0 +1,4 @@
+Retrieval-augmented generation, or RAG, combines document retrieval with answer generation.
+In a minimum RAG pipeline, documents are loaded, split into chunks, embedded, and stored in a vector store.
+At question time, the query is embedded, similar chunks are retrieved, and those chunks are passed to a language model as context.
+Grounded answering means the final answer should stay consistent with the retrieved context instead of inventing unsupported facts.

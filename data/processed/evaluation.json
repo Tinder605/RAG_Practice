@@ -1,0 +1,106 @@
+[
+  {
+    "question": "What is passed to the language model in a RAG pipeline?",
+    "expected_doc_id": "rag_intro",
+    "vector_results": [
+      {
+        "chunk_id": "rag_intro-chunk-0000",
+        "score": 0.5078367161190257,
+        "text": "Retrieval-augmented generation, or RAG, combines document retrieval with answer generation. In a minimum RAG pipeline, documents are loaded, split into chunks, embedded, and stored in a vector store. At question time, the query is embedded, similar chunks are retrieved, and those chunks are passed to a language model as context. Grounded answering means the final answer should stay consistent with the retrieved context instead of inventing unsupported facts.",
+        "metadata": {
+          "chunk_id": "rag_intro-chunk-0000",
+          "doc_id": "rag_intro",
+          "source": "data/docs/rag_intro.txt",
+          "chunk_index": 0
+        }
+      },
+      {
+        "chunk_id": "chroma_notes-chunk-0000",
+        "score": 0.3640468657768224,
+        "text": "Chroma is a vector store that commonly stores chunk-level records for retrieval. Each stored record can include an id, the chunk text, metadata such as doc_id and source, and the embedding vector. Keeping the schema simple makes it easier to inspect what was stored and what was retrieved.",
+        "metadata": {
+          "chunk_id": "chroma_notes-chunk-0000",
+          "doc_id": "chroma_notes",
+          "source": "data/docs/chroma_notes.txt",
+          "chunk_index": 0
+        }
+      }
+    ],
+    "keyword_results": [
+      {
+        "chunk_id": "rag_intro-chunk-0000",
+        "score": 2.132950246532225,
+        "text": "Retrieval-augmented generation, or RAG, combines document retrieval with answer generation. In a minimum RAG pipeline, documents are loaded, split into chunks, embedded, and stored in a vector store. At question time, the query is embedded, similar chunks are retrieved, and those chunks are passed to a language model as context. Grounded answering means the final answer should stay consistent with the retrieved context instead of inventing unsupported facts.",
+        "metadata": {
+          "chunk_id": "rag_intro-chunk-0000",
+          "doc_id": "rag_intro",
+          "source": "data/docs/rag_intro.txt",
+          "chunk_index": 0
+        }
+      },
+      {
+        "chunk_id": "chroma_notes-chunk-0000",
+        "score": 1.5499066008439726,
+        "text": "Chroma is a vector store that commonly stores chunk-level records for retrieval. Each stored record can include an id, the chunk text, metadata such as doc_id and source, and the embedding vector. Keeping the schema simple makes it easier to inspect what was stored and what was retrieved.",
+        "metadata": {
+          "chunk_id": "chroma_notes-chunk-0000",
+          "doc_id": "chroma_notes",
+          "source": "data/docs/chroma_notes.txt",
+          "chunk_index": 0
+        }
+      }
+    ]
+  },
+  {
+    "question": "What metadata should a chunk record keep?",
+    "expected_doc_id": "chroma_notes",
+    "vector_results": [
+      {
+        "chunk_id": "chroma_notes-chunk-0000",
+        "score": 0.4148699068225111,
+        "text": "Chroma is a vector store that commonly stores chunk-level records for retrieval. Each stored record can include an id, the chunk text, metadata such as doc_id and source, and the embedding vector. Keeping the schema simple makes it easier to inspect what was stored and what was retrieved.",
+        "metadata": {
+          "chunk_id": "chroma_notes-chunk-0000",
+          "doc_id": "chroma_notes",
+          "source": "data/docs/chroma_notes.txt",
+          "chunk_index": 0
+        }
+      },
+      {
+        "chunk_id": "rag_intro-chunk-0000",
+        "score": 0.2864731563356536,
+        "text": "Retrieval-augmented generation, or RAG, combines document retrieval with answer generation. In a minimum RAG pipeline, documents are loaded, split into chunks, embedded, and stored in a vector store. At question time, the query is embedded, similar chunks are retrieved, and those chunks are passed to a language model as context. Grounded answering means the final answer should stay consistent with the retrieved context instead of inventing unsupported facts.",
+        "metadata": {
+          "chunk_id": "rag_intro-chunk-0000",
+          "doc_id": "rag_intro",
+          "source": "data/docs/rag_intro.txt",
+          "chunk_index": 0
+        }
+      }
+    ],
+    "keyword_results": [
+      {
+        "chunk_id": "chroma_notes-chunk-0000",
+        "score": 1.291588834036644,
+        "text": "Chroma is a vector store that commonly stores chunk-level records for retrieval. Each stored record can include an id, the chunk text, metadata such as doc_id and source, and the embedding vector. Keeping the schema simple makes it easier to inspect what was stored and what was retrieved.",
+        "metadata": {
+          "chunk_id": "chroma_notes-chunk-0000",
+          "doc_id": "chroma_notes",
+          "source": "data/docs/chroma_notes.txt",
+          "chunk_index": 0
+        }
+      },
+      {
+        "chunk_id": "rag_intro-chunk-0000",
+        "score": 0.7109834155107416,
+        "text": "Retrieval-augmented generation, or RAG, combines document retrieval with answer generation. In a minimum RAG pipeline, documents are loaded, split into chunks, embedded, and stored in a vector store. At question time, the query is embedded, similar chunks are retrieved, and those chunks are passed to a language model as context. Grounded answering means the final answer should stay consistent with the retrieved context instead of inventing unsupported facts.",
+        "metadata": {
+          "chunk_id": "rag_intro-chunk-0000",
+          "doc_id": "rag_intro",
+          "source": "data/docs/rag_intro.txt",
+          "chunk_index": 0
+        }
+      }
+    ]
+  }
+]

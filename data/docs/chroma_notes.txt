@@ -1,0 +1,3 @@
+Chroma is a vector store that commonly stores chunk-level records for retrieval.
+Each stored record can include an id, the chunk text, metadata such as doc_id and source, and the embedding vector.
+Keeping the schema simple makes it easier to inspect what was stored and what was retrieved.
