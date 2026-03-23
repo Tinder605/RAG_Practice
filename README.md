@@ -125,6 +125,41 @@ This project implements the following steps:
 7. Build a grounded prompt
 8. Generate an answer
 
+
+<u>flowchart</u>
+
+```mermaid
+
+flowchart TB
+    p0[start]
+    p1[load_document]
+    p2[create chunks from document]
+    p3[create embedding <br/>（hashing/OpenAI）]
+    p4[build store records]
+    p5[save store]
+    p6[retrieve topN vector]
+    p7[build prompt]
+    if1{use LLM?}
+    p8[generate OpenAI answer]
+    p9[generate Grounded answer]
+    p10[return answer]
+    pe[end]
+
+    p0 --> p1
+    p1 --> p2
+    p2 --> p3
+    p3 --> p4
+    p4 --> p5
+    p5 --> p6
+    p6 --> p7
+    p7 --> if1
+    if1 -- True --> p8
+    if1 -- False --> p9
+    p8 --> p10
+    p9 --> p10
+    p10 --> pe
+```
+
 ## Architecture
 
 - `src/load_docs.py`: load local `.txt` and `.md` documents
@@ -241,3 +276,31 @@ pytest
 - inspect retrieved chunks before looking at the final answer
 - switch from the local hashing backend to OpenAI embeddings
 - replace the JSON vector store with Chroma later while keeping the chunk schema simple
+
+----
+### Appendix
+
+#### How embeddings are abstracted
+- Hashing (without OpenAI)
+    1.	Split each chunk into tokens (words)
+    2.	Hash each token to a fixed index
+    3.	Count the occurrences of each token
+    4.	Normalize the vector
+- OpenAI
+    1.	Split text into tokens internally
+    2.	Convert tokens into a high-dimensional embedding vector
+    3.	Use a pre-trained model to map semantic meaning
+    4.	Normalize the vector for similarity search
+
+
+#### How answers are generated
+- Grounded (without OpenAI)
+    1.	Split both the query and chunks into words
+    2.	Find sentences that share words with the query
+    3.	Select the most relevant sentences
+    4.	Generate an answer from the selected sentences
+- OpenAI
+    1.	Retrieve top-k relevant chunks using vector similarity
+    2.	Provide the chunks as context in the prompt
+    3.	Send the prompt to the LLM
+    4.	Generate an answer based on the given context
